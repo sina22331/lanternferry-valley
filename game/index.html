@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternferry Valley — an open-world lantern-keeping adventure</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#17251f;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+       background:radial-gradient(120% 120% at 50% 30%,#2c4a3a 0%,#17251f 70%)}
+  #wrap{position:relative;line-height:0}
+  canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;
+         box-shadow:0 18px 70px rgba(0,0,0,.55);border-radius:6px;background:#9fd3a8}
+  #hint{position:absolute;left:0;right:0;bottom:-26px;text-align:center;line-height:1.2;
+        font:13px/1.4 system-ui,sans-serif;color:#cfe6d4;opacity:.85}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="Lanternferry Valley game canvas. Use WASD to walk, E to interact, M for the map."></canvas>
+  <div id="hint">WASD / arrows walk &nbsp;·&nbsp; Shift sprint &nbsp;·&nbsp; E interact &nbsp;·&nbsp; M map &nbsp;·&nbsp; J journal &nbsp;·&nbsp; C season &nbsp;·&nbsp; H help</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
